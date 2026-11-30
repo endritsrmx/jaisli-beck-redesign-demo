@@ -245,7 +245,7 @@ const bestellCta = (root) => `<section class="sec sec--dunkel on-dark" aria-labe
   <div class="wrap">
     <div class="sec__head">
       <p class="eyebrow">Vorbestellen &amp; abholen</p>
-      <h2 id="bestellen-h">Morgen frisch, heute bestellt.</h2>
+      <h2 id="bestellen-h">Morgen frisch, heute bestellt</h2>
       <p>Sie bestellen online, wir backen und legen bereit. Abgerechnet wird in der Filiale – zu den gewohnten Ladenpreisen.</p>
     </div>
     <ol class="schritte">
@@ -253,7 +253,7 @@ const bestellCta = (root) => `<section class="sec sec--dunkel on-dark" aria-labe
       <li><span class="nr">2</span><h3>Filiale wählen</h3><p>Buchs, Aarau, Hunzenschwil, Muhen oder Densbüren – während der Öffnungszeiten.</p></li>
       <li><span class="nr">3</span><h3>Abholen &amp; bezahlen</h3><p>Sie bezahlen bei der Abholung zu den Ladenpreisen – auch mit Ihrer Jaisli-Kundenkarte.</p></li>
     </ol>
-    <p style="margin-top:40px"><a class="btn btn--rot" href="${root}bestellen/">Jetzt vorbestellen</a></p>
+    <p class="sec-ende"><a class="btn btn--rot" href="${root}bestellen/">Jetzt vorbestellen</a></p>
   </div>
 </section>`;
 
@@ -278,7 +278,7 @@ function filialMini(root) {
   <div class="hero__media" id="hero-media">${pic('1961-brot', { root, alt: 'Drei Laibe 1961 Brot mit eingestäubter Jahreszahl 1961', eager: true, sizes: '(max-width: 760px) 100vw, 70vw' })}</div>
   <div class="wrap hero__inner">
     <p class="eyebrow hero-stagger">Familienbäckerei in dritter Generation</p>
-    <h1 id="hero-h" class="hero-stagger">Bäcker mit Herz – <em>seit 1961.</em></h1>
+    <h1 id="hero-h" class="hero-stagger">Bäcker mit Herz – <em>seit 1961</em></h1>
     <p class="hero__lead hero-stagger">Aus Buchs für die Region Aarau: Brot mit langer Teigruhe, eigenem Sauerteig und Frischmilch vom Bauernhof nebenan.</p>
     <div class="hero__ctas hero-stagger">
       <a class="btn btn--rot" href="${root}bestellen/">Vorbestellen</a>
@@ -293,7 +293,7 @@ function filialMini(root) {
     ${orn}
     <h2 id="manifest-h" class="sr-only">Unser Handwerk</h2>
     <blockquote><p>Feinster Genuss beginnt mit Leidenschaft. Wir verbinden traditionelles Handwerk mit <em>regionalen Zutaten</em> und nachhaltigem Denken.</p></blockquote>
-    <cite class="caps" style="font-size:.84rem">Familie Jaisli und das Jaisli-Team</cite>
+    <cite class="caps" style="font-size:.94rem">Familie Jaisli und das Jaisli-Team</cite>
     <div class="fakten">
       <div><strong>1961</strong><span>gegründet in Buchs AG</span></div>
       <div><strong>bis 48 h</strong><span>Teigruhe</span></div>
@@ -306,12 +306,12 @@ function filialMini(root) {
   <div class="wrap">
     <div class="sec__head">
       <p class="eyebrow">Unser Sortiment</p>
-      <h2 id="sortiment-h">Jeden Tag frisch aus der Backstube in Buchs.</h2>
+      <h2 id="sortiment-h">Jeden Tag frisch aus der Backstube in Buchs</h2>
     </div>
     <div class="kapitel">
       ${kategorien.map((k, i) => `<a class="kapitel__item fade-in" href="${root}sortiment/#${k.id}">${pic(k.bild, { root, alt: '', sizes: i === 0 ? '(max-width: 860px) 100vw, 56vw' : '(max-width: 860px) 100vw, 44vw' })}<div class="kapitel__text"><h3>${k.name}</h3><p>${k.intro}</p><span class="caps">${produkte.filter((p) => p.kat === k.id).length} Produkte ansehen</span></div></a>`).join('\n      ')}
     </div>
-    <p style="margin-top:36px"><a class="link-pfeil" href="${root}geschaeftskunden/">Apéro, Znüni &amp; Geschäftskunden</a></p>
+    <p class="sec-ende"><a class="link-pfeil" href="${root}geschaeftskunden/">Apéro, Znüni &amp; Geschäftskunden</a></p>
   </div>
 </section>
 
@@ -321,11 +321,11 @@ ${bestellCta(root)}
   <div class="wrap">
     <div class="sec__head">
       <p class="eyebrow">Filialen</p>
-      <h2 id="filialen-h">Fünfmal in der Region Aarau.</h2>
+      <h2 id="filialen-h">Fünfmal in der Region Aarau</h2>
       <p>Von Densbüren bis Hunzenschwil – Montag bis Samstag für Sie da.</p>
     </div>
     ${filialMini(root)}
-    <p style="margin-top:32px"><a class="btn" href="${root}filialen/">Alle Filialen &amp; Karte</a></p>
+    <p class="sec-ende"><a class="btn" href="${root}filialen/">Alle Filialen &amp; Karte</a></p>
   </div>
 </section>
 
@@ -334,7 +334,7 @@ ${bestellCta(root)}
     <figure class="figur fade-in">${pic('team-ueber-uns', { root, dir: '', alt: 'Familie Jaisli und Team hinter der Ladentheke einer Jaisli-Beck-Filiale', sizes: '(max-width: 860px) 100vw, 50vw' })}<figcaption>Im Laden – Foto: Jaisli-Beck AG</figcaption></figure>
     <div class="tafel fade-in">
       <p class="eyebrow">Über uns</p>
-      <h2 id="familie-h">Drei Generationen, ein Handwerk.</h2>
+      <h2 id="familie-h">Drei Generationen, ein Handwerk</h2>
       <p>1961 gründeten Hansueli und Erika Jaisli in Buchs eine kleine Familienbäckerei. Heute führt Marc Jaisli den Betrieb in dritter Generation – gemeinsam mit Sandra Meier-Jaisli sowie Heidi und Beat Jaisli.</p>
       <p>Wir verzichten auf künstliche Aromastoffe und Fertigprodukte, lassen unsere Teige lange ruhen und stellen uns mit dem ReBack Brot gegen Foodwaste.</p>
       <p><a class="link-pfeil" href="${root}ueber-uns/">Unsere Geschichte</a></p>
@@ -346,7 +346,7 @@ ${bestellCta(root)}
   <div class="wrap split">
     <div>
       <p class="eyebrow">Kundenkarte</p>
-      <h2 id="karte-h">Aufladen und bis zu 10 % Mehrwert erhalten.</h2>
+      <h2 id="karte-h">Aufladen und bis zu 10 % Mehrwert erhalten</h2>
       <p style="color:var(--jb-text-2)">Mit der Jaisli-Kundenkarte bezahlen Sie bargeldlos in allen Filialen. Jede Aufladung belohnen wir mit einem Mehrwert.</p>
       <p><a class="btn" href="${root}kundenkarte/">Kundenkarte bestellen</a></p>
     </div>
