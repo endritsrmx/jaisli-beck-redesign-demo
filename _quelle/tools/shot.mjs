@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+const B='http://localhost:8765/jaisli-beck-redesign-demo/';
+const [,, pathArg='', w='1440', h='900', out='/home/claude/work/shot.png', full='0', wait='0'] = process.argv;
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const page = await browser.newPage({ viewport: { width: +w, height: +h }, locale: 'de-CH', timezoneId: 'Europe/Zurich' });
+const errs=[]; page.on('console', m => { if (m.type()==='error') errs.push(m.text()); }); page.on('pageerror', e=>errs.push(e.message));
+await page.goto(B + pathArg, { waitUntil: 'networkidle' });
+await page.waitForTimeout(+wait); await page.evaluate(async()=>{for(let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,60));}window.scrollTo(0,0);}); await page.evaluate(()=>document.querySelectorAll('.fade-in').forEach(e=>e.classList.add('is-in'))); await page.waitForTimeout(600);
+await page.screenshot({ path: out, fullPage: full==='1' });
+if (errs.length) console.log('ERRORS', errs);
+await browser.close();

@@ -202,6 +202,7 @@ window.JB_FILIALEN=[{"id":"buchs-keiserpark","nr":1,"name":"Buchs Keiserpark","k
         bad[0].focus(); return;
       }
       status.className = 'form__status'; status.textContent = '';
+      if (form.dataset.echt) { form.submit(); return; } // WordPress: echter Versand an admin-post.php
       var sum = danke && $('[data-summary]', danke);
       if (sum) {
         var fd = new FormData(form), filiale = F.filter(function (x) { return x.id === fd.get('filiale'); })[0];

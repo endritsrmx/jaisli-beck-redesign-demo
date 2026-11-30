@@ -70,14 +70,17 @@ Lighthouse 12 (lokal, Chrome headless, gzip wie GitHub Pages). Werte: Performanc
 
 | Seite | Desktop | Mobil (390 px) |
 |---|---|---|
-| Startseite (erster Besuch, mit Intro) | 100 / 100 / 100 / 100* | 87–94 / 100 / 100 / 100* |
-| Sortiment | 100 / 100 / 100 / 100* | 100 / 100 / 100 / 100* |
+| Startseite (erster Besuch, mit Intro) | 97–100 / 100 / 100 / 100* | 87–94 / 100 / 100 / 100* |
+| Sortiment | 97 / 100 / 100 / 100* | 100 / 100 / 100 / 100* |
+| Produktseite (ReBack Brot) | 100 / 100 / 100 / 100* | – |
 | Filialen | 100 / 100 / 100 / 100* | 100 / 100 / 100 / 100* |
 | Bestellen | 100 / 100 / 100 / 100* | 100 / 100 / 100 / 100* |
+| Geschäftskunden, Kundenkarte, Kontakt, Impressum, Datenschutz | 100 / 100 / 100 / 100* | – |
 | Über uns | 100 / 100 / 100 / 100* | 92 / 100 / 100 / 100* |
 
 \* SEO lokal 92, weil `robots.txt` bei einer GitHub-Pages-Projektseite nicht im Domain-Stamm liegt. Auf www.jaisli-beck.ch entfällt das.
-Startseite mobil: Die gemessene LCP liegt bei rund 0,2 s; die simulierte Drosselung rechnet GSAP (ca. 70 KB) für das Intro mit ein. Beim zweiten Besuch fällt das Intro weg.
+Startseite mobil: Die tatsächlich gemessene LCP liegt bei rund 0,2 s; die simulierte Drosselung rechnet GSAP (ca. 70 KB) für das Intro mit ein. Beim zweiten Besuch fällt das Intro weg. Gesamtgewicht der Startseite rund 0,6 MB (heute 6,2 MB eigene Dateien).
+Funktionstest Bestellformular (Playwright): Pflichtfelder, Vorbelegung aus Produkt-/Filialseite, Sonntag gesperrt, 17:00-Regel, Abholzeiten je Filiale, Danke-Zustand mit Zusammenfassung – bestanden.
 
 - [x] WCAG AA: Kontraste geprüft (Anthrazit auf Weiss 18,3:1, Grau #4A4D4D auf Papier 7,4:1, Weiss auf Rot #DB2920 4,8:1; Rot auf Papier 4,2:1 nur für grosse Ziffern und Dekor), sichtbarer Fokus, Tastaturbedienung inkl. Filialplan, Formularbeschriftungen, Fehlermeldungen pro Feld, Zielgrössen ≥ 44 px.
 - [x] nDSG: Impressum und Datenschutzerklärung vorhanden (offene Angaben markiert), keine Tracker, Karte erst nach Einwilligung, Fonts lokal.

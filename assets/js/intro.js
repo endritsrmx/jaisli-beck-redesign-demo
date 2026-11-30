@@ -9,7 +9,8 @@
   var stage = document.getElementById('intro-stage');
   var svg = document.getElementById('intro-logo');
   var hdLogo = document.getElementById('hd-logo');
-  var main = document.getElementById('inhalt');
+  var main = document.getElementById('inhalt') || document.getElementById('content') || document.querySelector('main');
+  if (main && !main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1');
   var panels = intro.querySelectorAll('.intro__panel');
   var seit = intro.querySelector('.intro__seit');
   var done = false;
